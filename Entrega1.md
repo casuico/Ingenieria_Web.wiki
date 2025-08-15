@@ -111,6 +111,7 @@ Administradores: Serán aquellos usuarios del sitio web con permisos para admini
 
 ### Escenario 1: Usuario busca adoptar un animal
 <ins>Necesidad/Motivación:</ins> Un usuario quiere encontrar una mascota para adoptar que se adapte a su estilo de vida y preferencias (tipo, edad, sexo).
+
 **Pasos para resolver la necesidad:**
 1. El usuario ingresa al sitio web.
 2. Navega o utiliza el buscador con filtros (tipo de animal, edad, sexo, ubicación, etc.).
@@ -119,22 +120,24 @@ Administradores: Serán aquellos usuarios del sitio web con permisos para admini
 5. Si le interesa, usa el botón “Enviar Consulta” para contactar al responsable y hacer preguntas o coordinar la adopción.
 
 ### Escenario 2: Usuario quiere publicar un animal para adopción
-Necesidad/Motivación:
+<ins>Necesidad/Motivación:</ins>
 Una persona o voluntario desea publicar un animal para darlo en adopción y llegar a una mayor cantidad de posibles adoptantes.
-Pasos para resolver la necesidad:
-El usuario ingresa y se registra o inicia sesión en el sitio.
-Accede a la sección para crear una nueva publicación.
-Completa el formulario con datos del animal (nombre, especie, edad, estado de salud, fotos, contacto).
-Envía la publicación para revisión.
-Un administrador revisa la publicación, la aprueba o solicita modificaciones.
-La publicación queda visible para todos los usuarios una vez aprobada.
+
+**Pasos para resolver la necesidad:**
+1. El usuario ingresa y se registra o inicia sesión en el sitio.
+2. Accede a la sección para crear una nueva publicación.
+3. Completa el formulario con datos del animal (nombre, especie, edad, estado de salud, fotos, contacto).
+4. Envía la publicación para revisión.
+5. Un administrador revisa la publicación, la aprueba o solicita modificaciones.
+6. La publicación queda visible para todos los usuarios una vez aprobada.
 
 ### Escenario 3: Administrador gestiona contenido y comunidad
-Necesidad/Motivación:
+<ins>Necesidad/Motivación:</ins>
 Un administrador debe mantener el sitio seguro, confiable y amigable para los usuarios, asegurando la calidad de las publicaciones y la buena convivencia en la comunidad.
-Pasos para resolver la necesidad:
-El administrador inicia sesión en el panel de administración.
-Revisa nuevas publicaciones pendientes de aprobación y decide aprobar, rechazar o solicitar cambios.
-Supervisa la sección comunitaria, moderando comentarios inapropiados o reportados.
-Edita publicaciones si es necesario para corregir información o mejorar la presentación.
-Gestiona usuarios y mantiene el orden general del sitio.
+
+**Pasos para resolver la necesidad:**
+1. El administrador inicia sesión en el panel de administración.
+2. Revisa nuevas publicaciones pendientes de aprobación y decide aprobar, rechazar o solicitar cambios.
+3. Supervisa la sección comunitaria, moderando comentarios inapropiados o reportados.
+4. Edita publicaciones si es necesario para corregir información o mejorar la presentación.
+5. Gestiona usuarios y mantiene el orden general del sitio.
