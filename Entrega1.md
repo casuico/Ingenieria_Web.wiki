@@ -74,7 +74,7 @@ Limitación geográfica para aquellos no residentes en Rafaela.
 Requiere tiempo y un vehículo para desplazarse hasta el lugar.
 Horarios limitados del establecimiento.
 
-**Hogares de tránsito:** Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción:
+### Hogares de tránsito: Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción:
 
 <ins>Ventajas:</ins>
 1. Permite conocer mejor la personalidad del animal, ya que vive en un entorno hogareño.
