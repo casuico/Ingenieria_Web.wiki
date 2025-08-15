@@ -67,7 +67,8 @@ Establecimiento dedicado al refugio de perros para adopción
 2. Menos visibilidad en internet.
 3. Menor disponibilidad de información previa.
 
-**A.R.P.A:** Asociación Rafaelina Protectora de Animales.
+### A.R.P.A:
+Asociación Rafaelina Protectora de Animales.
 
 <ins>Ventajas:</ins>
 1. Asesoramiento y comunicación directa e inmediata con el personal.
@@ -79,7 +80,8 @@ Establecimiento dedicado al refugio de perros para adopción
 2. Requiere tiempo y un vehículo para desplazarse hasta el lugar.
 3. Horarios limitados del establecimiento.
 
-**Hogares de tránsito:** Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción:
+### Hogares de tránsito:
+Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción
 
 <ins>Ventajas:</ins>
 1. Permite conocer mejor la personalidad del animal, ya que vive en un entorno hogareño.
