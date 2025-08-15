@@ -5,10 +5,10 @@ El proyecto se tratará de un sitio web que servirá para realizar publicaciones
 
 # Funcionamiento general:
 
-El usuario ingresa al sitio web donde podrá visualizar diferentes publicaciones de los animales que se encuentren en adopción, podrá realizar búsquedas en base a diferentes filtros, como por ejemplo, tipo de animal (perro, gato, conejo, etc), edad, sexo, entre otros.
-Podrá seleccionar cualquier publicación para indagar más en detalle sobre la misma (si el animal necesita vacunas, si posee alguna enfermedad/discapacidad, si precisa cierto tipo de alimento, cuidados especiales, etc).
-Si quiere adoptar un animal, cada publicación tendrá adjuntado un botón de “Enviar Consulta” a la persona indicada a cargo del animal para continuar charlando sobre el tema.
-Además los usuarios tendrán la posibilidad de realizar publicaciones sobre animales que se encuentren en adopción, esta publicación será aprobada o no por el/los administradores del sitio.
+1. El usuario ingresa al sitio web donde podrá visualizar diferentes publicaciones de los animales que se encuentren en adopción, podrá realizar búsquedas en base a diferentes filtros, como por ejemplo, tipo de animal (perro, gato, conejo, etc), edad, sexo, entre otros.
+2. Podrá seleccionar cualquier publicación para indagar más en detalle sobre la misma (si el animal necesita vacunas, si posee alguna enfermedad/discapacidad, si precisa cierto tipo de alimento, cuidados especiales, etc).
+3. Si quiere adoptar un animal, cada publicación tendrá adjuntado un botón de “Enviar Consulta” a la persona indicada a cargo del animal para continuar charlando sobre el tema.
+4. Además los usuarios tendrán la posibilidad de realizar publicaciones sobre animales que se encuentren en adopción, esta publicación será aprobada o no por el/los administradores del sitio.
 
 # Objetivo:
 
@@ -37,7 +37,7 @@ Es una cuenta de facebook donde se realizan publicaciones sobre gatos y perros e
 3. Si bien la comunidad está creada dentro de facebook, hoy en día los usuarios le dan más uso a otras redes sociales como Instagram o Tiktok.
 
 ### rema.rafaela.adopciones:
-Es una cuenta de instagram formada por voluntarias cuyo fin es lograr la adopción de los perros que se encuentran en el refugio municipal de Rafaela.
+Es una cuenta de instagram formada por voluntarias cuyo fin es lograr la adopción de los perros que se encuentran en el refugio municipal de Rafaela [link](https://www.instagram.com/rema.rafaela.adopciones/).
 
 <ins>Ventajas:</ins>
 1. Es una cuenta que ya posee varios seguidores, con lo cual ya tiene su público (3300 seguidores)
