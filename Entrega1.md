@@ -23,35 +23,44 @@ La idea surge de nuestra afinidad y cariño por los animales. Los tres integrant
 # Análisis Competitivo:
 
 ## Online:
-### RAFAELA! GATOS Y PERROS EN ADOPCIÓN: Es una cuenta de facebook donde se realizan publicaciones sobre gatos y perros en la ciudad de Rafaela para su adopción ([link](https://www.facebook.com/groups/245366599297476/?locale=es_LA)).
-Ventajas:
-Es una comunidad ya asentada con bastantes miembros.
-Se realizan posteos recurrentemente, con lo cual también es una comunidad activa.
-Es una comunidad de facebook, con lo cual ya tiene llegada a casi todas las personas al estar creada sobre una red social famosa y ampliamente usada.
-Desventajas:
-Es una comunidad enfocada exclusivamente a la ciudad de Rafaela, con lo cual su alcance es limitado.
-Está enfocada únicamente a la adopción de perros y gatos, con lo cual reduce el espectro de animales que puedan ser adoptados.
-Si bien la comunidad está creada dentro de facebook, hoy en día los usuarios le dan más uso a otras redes sociales como Instagram o Tiktok.
+### RAFAELA! GATOS Y PERROS EN ADOPCIÓN:
+Es una cuenta de facebook donde se realizan publicaciones sobre gatos y perros en la ciudad de Rafaela para su adopción ([link](https://www.facebook.com/groups/245366599297476/?locale=es_LA)).
 
-### rema.rafaela.adopciones: Es una cuenta de instagram formada por voluntarias cuyo fin es lograr la adopción de los perros que se encuentran en el refugio municipal de Rafaela.
-Ventajas:
-Es una cuenta que ya posee varios seguidores, con lo cual ya tiene su público (3300 seguidores)
-Está creada sobre una red social muy famosa y actualmente ampliamente usada.
-La visibilidad que puede exponer la cuenta es muy grande, ya que hoy en día casi todo el mundo tiene instagram.
-Desventajas:
-Es una comunidad enfocada únicamente a la adopción de perros.
-La cuenta está solamente dirigida para personas que vivan en la ciudad de Rafaela.
-Tiene publicaciones muy viejas, con lo cual podría dar la pauta de que la cuenta no está activa o no se usa mucho.
+<ins>Ventajas:</ins>
+1. Es una comunidad ya asentada con bastantes miembros.
+2. Se realizan posteos recurrentemente, con lo cual también es una comunidad activa.
+3. Es una comunidad de facebook, con lo cual ya tiene llegada a casi todas las personas al estar creada sobre una red social famosa y ampliamente usada.
 
-### adopciones pupi: Es un sitio web destinado a servicios de veterinaria, peluquería, microchips y adopción de mascotas.
-Ventajas:
-Tiene un buen posicionamiento en las búsquedas cuando se busca por alguno de estos servicios en internet.
-Además de adopción ofrece varios servicios más relacionados al tema de las mascotas.
-Tiene una interfaz de usuario bastante buena y agradable, lo que hace que la experiencia de usuario sea satisfactoria.
-Desventajas:
-Ofrece únicamente servicio de adopción para perros y gatos.
-Está disponible únicamente para Buenos Aires.
-No tiene una sección donde la comunidad pueda interactuar entre sí, como comentarios o intercambio de experiencias.
+<ins>Desventajas:</ins>
+1. Es una comunidad enfocada exclusivamente a la ciudad de Rafaela, con lo cual su alcance es limitado.
+2. Está enfocada únicamente a la adopción de perros y gatos, con lo cual reduce el espectro de animales que puedan ser adoptados.
+3. Si bien la comunidad está creada dentro de facebook, hoy en día los usuarios le dan más uso a otras redes sociales como Instagram o Tiktok.
+
+### rema.rafaela.adopciones:
+Es una cuenta de instagram formada por voluntarias cuyo fin es lograr la adopción de los perros que se encuentran en el refugio municipal de Rafaela.
+
+<ins>Ventajas:</ins>
+1. Es una cuenta que ya posee varios seguidores, con lo cual ya tiene su público (3300 seguidores)
+2. Está creada sobre una red social muy famosa y actualmente ampliamente usada.
+3. La visibilidad que puede exponer la cuenta es muy grande, ya que hoy en día casi todo el mundo tiene instagram.
+
+<ins>Desventajas:</ins>
+1. Es una comunidad enfocada únicamente a la adopción de perros.
+2. La cuenta está solamente dirigida para personas que vivan en la ciudad de Rafaela.
+3. Tiene publicaciones muy viejas, con lo cual podría dar la pauta de que la cuenta no está activa o no se usa mucho.
+
+### adopciones pupi:
+Es un sitio web destinado a servicios de veterinaria, peluquería, microchips y adopción de mascotas.
+
+</ins>Ventajas:</ins>
+1. Tiene un buen posicionamiento en las búsquedas cuando se busca por alguno de estos servicios en internet.
+2. Además de adopción ofrece varios servicios más relacionados al tema de las mascotas.
+3. Tiene una interfaz de usuario bastante buena y agradable, lo que hace que la experiencia de usuario sea satisfactoria.
+
+<ins>Desventajas:</ins>
+1. Ofrece únicamente servicio de adopción para perros y gatos.
+2. Está disponible únicamente para Buenos Aires.
+3. No tiene una sección donde la comunidad pueda interactuar entre sí, como comentarios o intercambio de experiencias.
 
 ## Offline:
 ### Refugio municipal de Rafaela: 
