@@ -37,7 +37,7 @@ Es una cuenta de facebook donde se realizan publicaciones sobre gatos y perros e
 3. Si bien la comunidad está creada dentro de facebook, hoy en día los usuarios le dan más uso a otras redes sociales como Instagram o Tiktok.
 
 ### rema.rafaela.adopciones:
-Es una cuenta de instagram formada por voluntarias cuyo fin es lograr la adopción de los perros que se encuentran en el refugio municipal de Rafaela [link](https://www.instagram.com/rema.rafaela.adopciones/).
+Es una cuenta de instagram formada por voluntarias cuyo fin es lograr la adopción de los perros que se encuentran en el refugio municipal de Rafaela [(link)](https://www.instagram.com/rema.rafaela.adopciones/).
 
 <ins>Ventajas:</ins>
 1. Es una cuenta que ya posee varios seguidores, con lo cual ya tiene su público (3300 seguidores)
