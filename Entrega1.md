@@ -74,24 +74,26 @@ Limitación geográfica para aquellos no residentes en Rafaela.
 Requiere tiempo y un vehículo para desplazarse hasta el lugar.
 Horarios limitados del establecimiento.
 
-### Hogares de tránsito: Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción:
-Ventajas:
-Permite conocer mejor la personalidad del animal, ya que vive en un entorno hogareño.
-Mayor información sobre sus hábitos, forma de ser, contacto con persona u otros animales.
-Posibilidad de recibir recomendaciones personalizadas del hogar de tránsito sobre cuidados y adaptación.
-Desventajas:
-Puede haber un tiempo de espera si el animal todavía no está listo para ser entregado.
-El vínculo afectivo que el animal desarrolló con la familia de tránsito puede dificultar la adaptación inicial con el adoptante.
-Posibles requisitos o entrevistas adicionales solicitados por el hogar de tránsito antes de la adopción.
+**Hogares de tránsito:** Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción:
+
+<ins>Ventajas:</ins>
+1. Permite conocer mejor la personalidad del animal, ya que vive en un entorno hogareño.
+2. Mayor información sobre sus hábitos, forma de ser, contacto con persona u otros animales.
+3. Posibilidad de recibir recomendaciones personalizadas del hogar de tránsito sobre cuidados y adaptación.
+
+<ins>Desventajas:</ins>
+1. Puede haber un tiempo de espera si el animal todavía no está listo para ser entregado.
+2. El vínculo afectivo que el animal desarrolló con la familia de tránsito puede dificultar la adaptación inicial con el adoptante.
+3. Posibles requisitos o entrevistas adicionales solicitados por el hogar de tránsito antes de la adopción.
 
 
 # Identificación de usuarios
 
 ## Clases de usuarios:
 
-Usuario normal: Serán los usuario que usarán el sitio web para ver los animales en adopción o para realizar alguna publicación sobre algún animal para adoptar.
+<ins>Usuario normal:</ins> Serán los usuario que usarán el sitio web para ver los animales en adopción o para realizar alguna publicación sobre algún animal para adoptar.
 
-Administradores: Serán aquellos usuarios del sitio web con permisos para administrar el sitio web, podrán aprobar o rechazar pedidos de publicaciones, podrán editarlas en caso de ser necesario, gestionan la sección donde la comunidad interactuará entre sí, eliminando comentarios que les parecen indebidos, entre otras acciones.
+<ins>Administradores:</ins> Serán aquellos usuarios del sitio web con permisos para administrar el sitio web, podrán aprobar o rechazar pedidos de publicaciones, podrán editarlas en caso de ser necesario, gestionan la sección donde la comunidad interactuará entre sí, eliminando comentarios que les parecen indebidos, entre otras acciones.
 
 # Perfiles de usuarios:
 
