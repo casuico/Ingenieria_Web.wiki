@@ -54,27 +54,31 @@ Está disponible únicamente para Buenos Aires.
 No tiene una sección donde la comunidad pueda interactuar entre sí, como comentarios o intercambio de experiencias.
 
 ## Offline:
-### Refugio municipal de Rafaela: Establecimiento dedicado al refugio de perros para adopción
-Ventajas:
-Es un lugar físico donde cualquier persona podría ir y preguntar por algún animal para adoptar.
-Se puede tener un contacto directo con el animal.
-Al poder ir físicamente al lugar se puede apreciar de inmediato la transparencia del establecimiento, el cuidado que reciben los animales, salud, higiene, etc.
-Desventajas:
-No tiene tanto alcance al estar solo en Rafaela.
-Menos visibilidad en internet.
-Menor disponibilidad de información previa.
+**Refugio municipal de Rafaela:** Establecimiento dedicado al refugio de perros para adopción
 
-### A.R.P.A: Asociación Rafaelina Protectora de Animales.
-Ventajas:
-Asesoramiento y comunicación directa e inmediata con el personal.
-Mayor confianza y seguridad al hablar directamente con la persona.
-Es un establecimiento ya conocido en la ciudad.
-Desventajas:
-Limitación geográfica para aquellos no residentes en Rafaela.
-Requiere tiempo y un vehículo para desplazarse hasta el lugar.
-Horarios limitados del establecimiento.
+<ins>Ventajas:</ins>
+1. Es un lugar físico donde cualquier persona podría ir y preguntar por algún animal para adoptar.
+2. Se puede tener un contacto directo con el animal.
+3. Al poder ir físicamente al lugar se puede apreciar de inmediato la transparencia del establecimiento, el cuidado que reciben los animales, salud, higiene, etc.
 
-### Hogares de tránsito: ### Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción:
+<ins>Desventajas:</ins>
+1. No tiene tanto alcance al estar solo en Rafaela.
+2. Menos visibilidad en internet.
+3. Menor disponibilidad de información previa.
+
+**A.R.P.A:** Asociación Rafaelina Protectora de Animales.
+
+<ins>Ventajas:</ins>
+1. Asesoramiento y comunicación directa e inmediata con el personal.
+2. Mayor confianza y seguridad al hablar directamente con la persona.
+3. Es un establecimiento ya conocido en la ciudad.
+
+<ins>Desventajas:</ins>
+1. Limitación geográfica para aquellos no residentes en Rafaela.
+2. Requiere tiempo y un vehículo para desplazarse hasta el lugar.
+3. Horarios limitados del establecimiento.
+
+**Hogares de tránsito:** Hogares de personas que disponen de su vivienda para alojar temporalmente a animales para su adopción:
 
 <ins>Ventajas:</ins>
 1. Permite conocer mejor la personalidad del animal, ya que vive en un entorno hogareño.
