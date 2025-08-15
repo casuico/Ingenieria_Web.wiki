@@ -97,7 +97,7 @@ Administradores: Serán aquellos usuarios del sitio web con permisos para admini
 
 1. **María, amante de los animales que busca adoptar:** Mujer de 32 años, vive en zona urbana, tiene experiencia previa con mascotas y desea adoptar un perro para compañía.
  
-   <div style="margin-left: 40px;">
+   <div style="margin-left: 70px;">
    <ins>Motivación:</ins> Quiere encontrar un animal que se adapte a su estilo de vida y necesidades, y busca una plataforma confiable donde pueda ver información detallada sobre los animales disponibles, además de poder contactarse fácilmente con quienes los cuidan para realizar consultas.
    </div>
 
