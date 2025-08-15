@@ -100,11 +100,9 @@ Administradores: Serán aquellos usuarios del sitio web con permisos para admini
    *  <ins>Motivación:</ins> Quiere encontrar un animal que se adapte a su estilo de vida y necesidades, y busca una plataforma confiable donde pueda ver información detallada sobre los animales disponibles, además de poder contactarse fácilmente con quienes los cuidan para realizar consultas.
 
 2. **Carlos, voluntario en refugios y hogar de tránsito:** Hombre de 45 años, dedicado a cuidar animales en hogares temporales, y que suele gestionar adopciones.
-
    *  <ins>Motivación:</ins> Necesita un espacio donde pueda publicar animales que tiene en cuidado, además valora poder interactuar con la comunidad para resolver dudas o compartir experiencias.
 
 3. **Lucía, administradora de la plataforma:** Mujer de 28 años, responsable del mantenimiento y moderación del sitio.
-
    *  <ins>Motivación:</ins> Busca garantizar que el contenido del sitio sea seguro, confiable y amigable para los usuarios. Su rol implica aprobar o rechazar publicaciones, gestionar la interacción entre usuarios, y moderar comentarios para evitar información falsa o inapropiada, asegurando una experiencia positiva para toda la comunidad.
 
 
@@ -112,13 +110,13 @@ Administradores: Serán aquellos usuarios del sitio web con permisos para admini
 # Escenarios de uso
 
 ### Escenario 1: Usuario busca adoptar un animal
-Necesidad/Motivación: Un usuario quiere encontrar una mascota para adoptar que se adapte a su estilo de vida y preferencias (tipo, edad, sexo).
-Pasos para resolver la necesidad:
-El usuario ingresa al sitio web.
-Navega o utiliza el buscador con filtros (tipo de animal, edad, sexo, ubicación, etc.).
-Visualiza las publicaciones de animales disponibles para adopción.
-Selecciona una publicación para ver detalles específicos (salud, cuidados, historia).
-Si le interesa, usa el botón “Enviar Consulta” para contactar al responsable y hacer preguntas o coordinar la adopción.
+<ins>Necesidad/Motivación:</ins> Un usuario quiere encontrar una mascota para adoptar que se adapte a su estilo de vida y preferencias (tipo, edad, sexo).
+**Pasos para resolver la necesidad:**
+1. El usuario ingresa al sitio web.
+2. Navega o utiliza el buscador con filtros (tipo de animal, edad, sexo, ubicación, etc.).
+3. Visualiza las publicaciones de animales disponibles para adopción.
+4. Selecciona una publicación para ver detalles específicos (salud, cuidados, historia).
+5. Si le interesa, usa el botón “Enviar Consulta” para contactar al responsable y hacer preguntas o coordinar la adopción.
 
 ### Escenario 2: Usuario quiere publicar un animal para adopción
 Necesidad/Motivación:
