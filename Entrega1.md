@@ -96,7 +96,7 @@ Administradores: Serán aquellos usuarios del sitio web con permisos para admini
 # Perfiles de usuarios:
 
 1. María, amante de los animales que busca adoptar: Mujer de 32 años, vive en zona urbana, tiene experiencia previa con mascotas y desea adoptar un perro para compañía. 
-* Motivación: Quiere encontrar un animal que se adapte a su estilo de vida y necesidades, y busca una plataforma confiable donde pueda ver información detallada sobre los animales disponibles, además de poder contactarse fácilmente con quienes los cuidan para realizar consultas.
+> Motivación: Quiere encontrar un animal que se adapte a su estilo de vida y necesidades, y busca una plataforma confiable donde pueda ver información detallada sobre los animales disponibles, además de poder contactarse fácilmente con quienes los cuidan para realizar consultas.
 
 2. Carlos, voluntario en refugios y hogar de tránsito: Hombre de 45 años, dedicado a cuidar animales en hogares temporales, y que suele gestionar adopciones.
 Motivación: Necesita un espacio donde pueda publicar animales que tiene en cuidado, además valora poder interactuar con la comunidad para resolver dudas o compartir experiencias.
