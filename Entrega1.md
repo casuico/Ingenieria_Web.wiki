@@ -54,7 +54,8 @@ Está disponible únicamente para Buenos Aires.
 No tiene una sección donde la comunidad pueda interactuar entre sí, como comentarios o intercambio de experiencias.
 
 ## Offline:
-**Refugio municipal de Rafaela:** Establecimiento dedicado al refugio de perros para adopción
+### Refugio municipal de Rafaela: 
+Establecimiento dedicado al refugio de perros para adopción
 
 <ins>Ventajas:</ins>
 1. Es un lugar físico donde cualquier persona podría ir y preguntar por algún animal para adoptar.
