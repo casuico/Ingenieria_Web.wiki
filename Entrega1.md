@@ -113,14 +113,14 @@ Hogares de personas que disponen de su vivienda para alojar temporalmente a anim
 
 # Perfiles de usuarios:
 
-1. **María, amante de los animales que busca adoptar:**  
-   Mujer de 32 años, vive en zona urbana, tiene experiencia previa con mascotas y desea adoptar un perro para compañía.
+1. **María, contadora pública, amante de los animales que busca adoptar:**  
+   Mujer de 32 años, vive en zona urbana, familiarizada con la tecnología debido a su edad y profesión, accede a la página mediante su celular, ya que es lo que siempre tiene a mano, tiene experiencia previa con mascotas y desea adoptar un perro para compañía.
    *  <ins>Motivación:</ins> Quiere encontrar un animal que se adapte a su estilo de vida y necesidades, y busca una plataforma confiable donde pueda ver información detallada sobre los animales disponibles, además de poder contactarse fácilmente con quienes los cuidan para realizar consultas.
 
-2. **Carlos, voluntario en refugios y hogar de tránsito:** Hombre de 45 años, dedicado a cuidar animales en hogares temporales, y que suele gestionar adopciones.
-   *  <ins>Motivación:</ins> Necesita un espacio donde pueda publicar animales que tiene en cuidado, además valora poder interactuar con la comunidad para resolver dudas o compartir experiencias.
+2. **Carlos, bombero profesional, es voluntario en refugios y hogar de tránsito:** Hombre de 45 años, dedica parte de su tiempo a cuidar animales en refugios y en su casa (como hogar de transito), no tan familiarizado con la tecnología, prefiere usarla lo justo y necesario y accede a la página mediante su computadora, porque le parece más facil de esta menera que mediante un celular.
+   *  <ins>Motivación:</ins> Debido a que suele tener varios animales en transito, necesita un espacio donde pueda publicarlos para su adopción, además valora poder interactuar con la comunidad para resolver dudas o compartir experiencias.
 
-3. **Lucía, administradora de la plataforma:** Mujer de 28 años, responsable del mantenimiento y moderación del sitio.
+3. **Lucía, abogada y administradora de la plataforma:** Mujer de 28 años, responsable del mantenimiento y moderación del sitio, tiene buen nivel técnico debido a su profesion y edad y accede a la plataforma tanto desde su computadora como desde su celular, depediendo que tenga a mano más rapido.
    *  <ins>Motivación:</ins> Busca garantizar que el contenido del sitio sea seguro, confiable y amigable para los usuarios. Su rol implica aprobar o rechazar publicaciones, gestionar la interacción entre usuarios, y moderar comentarios para evitar información falsa o inapropiada, asegurando una experiencia positiva para toda la comunidad.
 
 
@@ -149,13 +149,13 @@ Una persona o voluntario desea publicar un animal para darlo en adopción y lleg
 5. Un administrador revisa la publicación, la aprueba o solicita modificaciones.
 6. La publicación queda visible para todos los usuarios una vez aprobada.
 
-### Escenario 3: Administrador gestiona contenido y comunidad
+### Escenario 3: Un usuario da en adopción una mascota
 <ins>Necesidad/Motivación:</ins>
-Un administrador debe mantener el sitio seguro, confiable y amigable para los usuarios, asegurando la calidad de las publicaciones y la buena convivencia en la comunidad.
+Una persona que publicó un animal para adopción recibe consultas de posibles adoptantes y tiene decidir a quién entregárselo.
 
 **Pasos para resolver la necesidad:**
-1. El administrador inicia sesión en el panel de administración.
-2. Revisa nuevas publicaciones pendientes de aprobación y decide aprobar, rechazar o solicitar cambios.
-3. Supervisa la sección comunitaria, moderando comentarios inapropiados o reportados.
-4. Edita publicaciones si es necesario para corregir información o mejorar la presentación.
-5. Gestiona usuarios y mantiene el orden general del sitio.
+1. El usuario recibe una consulta vía email sobre una de sus publicaciones.
+2. Las partes continúan la comunicación mediante email/WhatsApp o el medio que elijan.
+3. El usuario dueño de la publicación evalúa la seriedad y condiciones del adoptante.
+4. Si cumple con todos los requisitos, el usuario acuerda formalmente la adopción.
+5. Las partes acuerdan un encuentro donde el animal es entregado al adoptante.
