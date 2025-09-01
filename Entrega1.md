@@ -159,3 +159,4 @@ Una persona que publicó un animal para adopción recibe consultas de posibles a
 3. El usuario dueño de la publicación evalúa la seriedad y condiciones del adoptante.
 4. Si cumple con todos los requisitos, el usuario acuerda formalmente la adopción.
 5. Las partes acuerdan un encuentro donde el animal es entregado al adoptante.
+6. El animal es marcado como "adoptado" en el sitio web, con lo cual deja de estar visible para los usuarios
