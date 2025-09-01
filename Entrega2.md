@@ -1,6 +1,6 @@
 # Flujo de estado de usuario:
 
-<img width="992" height="568" alt="Flujo de estados usuario" src="https://github.com/user-attachments/assets/a1025692-6fc2-49a1-a1a7-7a9b41893642" />
+<img width="876" height="500" alt="Flujo de estados usuario(2)" src="https://github.com/user-attachments/assets/28b3bc3c-5268-4949-bbe2-565d5b0e368b" />
 
 
 # Flujo de páginas de registración y activación de usuarios:
