@@ -5,4 +5,4 @@
 
 # Flujo de páginas de registración y activación de usuarios:
 
-<img width="881" height="455" alt="Flujo registro y activacion usuario" src="https://github.com/user-attachments/assets/3c4a3128-e85b-46ec-a4ce-cd4b25ba3582" />
+<img width="935" height="462" alt="Flujo registro y activacion usuario(1)" src="https://github.com/user-attachments/assets/ae9662ca-b150-47ef-b65c-b34f3cd51244" />
